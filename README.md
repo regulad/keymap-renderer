@@ -19,3 +19,8 @@ Substantial parts of the rendering code for this project are taken from [`kle_re
 
 - Additional KDL creators
 - Code is a little jank, but is readable.
+
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate the iteration of this project.
